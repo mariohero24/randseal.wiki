@@ -2,7 +2,10 @@ Welcome to the randseal docs!
 
 A little project I made while bored
 
-To start out, just class your ranseal client
+To start out, just import randseal and class your ranseal client
+```powershell
+pip install randseal
+```
 ```py
 from randseal import Client
 
