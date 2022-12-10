@@ -1,4 +1,4 @@
-#### Coroutine
+# Coroutine
 Returns a `discord.File()` of a seal
 ## Usage
 
