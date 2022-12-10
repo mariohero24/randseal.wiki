@@ -1,8 +1,8 @@
 # Function
 Returns a `discord.Embed` with a seal image, blank colour, and an optional title
+
 You can edit the embed the same way you could with a normal embed
 ## Usage
-
 ```py
 fun = bot.create_group("fun")
 @fun.command()
