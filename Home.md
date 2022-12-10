@@ -2,7 +2,7 @@ Welcome to the randseal docs!
 
 A little project I made while bored
 
-To start out, just import randseal and class your ranseal.Client and discord.Bot
+To start out, just import randseal and class your `ranseal.Client` and `discord.Bot`
 ```powershell
 pip install randseal
 ```
