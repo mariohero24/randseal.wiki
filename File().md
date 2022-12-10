@@ -5,7 +5,7 @@ Returns a `discord.File()` of a seal (however, it is not recommended as it is [b
 ```py
 fun = bot.create_group("fun")
 @fun.command()
-async def seal(ctx):
+async def seal2(ctx):
   await ctx.respond(file=client.File())
 ```
 ## Ouputs
